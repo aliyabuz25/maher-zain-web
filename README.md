@@ -1,6 +1,6 @@
-# Maher Zain — Standalone Official Website
+# Maher Zain — Artist Web Experience
 
-A standalone flagship web experience and Progressive Web App (PWA) designed and built for international artist **Maher Zain**.
+A standalone web experience and Progressive Web App (PWA) concept designed and built for international artist **Maher Zain**.
 
 **Live Demo:** [maherzain-tan.vercel.app](https://maherzain-tan.vercel.app)
 
