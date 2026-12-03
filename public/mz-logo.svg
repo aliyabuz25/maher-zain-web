@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <!-- Bold minimalist geometric MZ monogram echoing the sleek negative-space silhouette -->
+  <path
+    d="M16 92V28h12.5l22.5 34.5L73.5 28H86v26.5H74.5V46.2L54.8 76.2h-7.6L27.5 46.2V92H16Z"
+    fill="#FFFFFF"
+  />
+  <path
+    d="M64 60h40v10.2L79.8 81.8H104V92H62v-10.2l24.2-11.6H64V60Z"
+    fill="#FFFFFF"
+  />
+  <rect x="64" y="53" width="40" height="3.2" fill="#FFFFFF" opacity="0.92" />
+</svg>
